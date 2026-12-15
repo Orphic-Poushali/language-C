@@ -1,2 +1,2 @@
 # language-C
-the og mother language
+the OG mother language
